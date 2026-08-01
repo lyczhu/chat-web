@@ -1,0 +1,25 @@
+# 依赖安装产物（容器内会重新安装，无需传入构建上下文）
+node_modules
+
+# 本地构建输出（容器内会重新构建）
+dist
+
+# 版本控制与 IDE
+.git
+.gitignore
+.idea
+.vscode
+*.iml
+
+# 日志与缓存
+*.log
+logs
+.cache
+
+# 环境变量（不应进入镜像）
+.env
+.env.*
+!.env.example
+
+# 文档与报告（与前端运行无关）
+*.md
